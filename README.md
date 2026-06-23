@@ -88,6 +88,24 @@ Possible models include:
 - Support Vector Machine (SVM)
 - XGBoost
 
+## Model Performance
+
+Several machine learning classification models were trained and evaluated to predict whether a customer would subscribe to a term deposit.
+
+| Model | Accuracy |
+|---------|---------|
+| Gradient Boosting | **91.88%** |
+| Random Forest | **91.81%** |
+| Logistic Regression | **90.64%** |
+| KNN | **89.65%** |
+| SVM | **89.65%** |
+| Decision Tree | **89.35%** |
+| Naive Bayes | **87.25%** |
+
+### Best Model
+
+🏆 **Gradient Boosting** achieved the highest accuracy of **91.88%**, making it the best-performing model for this project.
+
 ### 5. Model Evaluation
 Models were compared using:
 - Accuracy
