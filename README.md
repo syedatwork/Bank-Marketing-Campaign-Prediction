@@ -153,6 +153,8 @@ The predictive model can help the bank:
 
 **Syed Abdul Wahab**
 
-- Email: [syedatwork12@gmail.com](mailto:syedatwork12@gmail.com)
-- LinkedIn: [wahab12](https://www.linkedin.com/in/wahab12)
-- GitHub: [syedatwork](https://github.com/syedatwork)
+📧 Email: syedatwork12@gmail.com
+
+🔗 LinkedIn: www.linkedin.com/in/wahab12
+
+💻 GitHub: https://github.com/syedatwork
